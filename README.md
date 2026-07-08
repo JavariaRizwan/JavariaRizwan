@@ -12,6 +12,8 @@ for freelance work? do reach, [📧 Email Me](mailto:javariarizwan332@gmail.com)
 
 ### [🏅 Oracle AI Vector Search Certified Professional](https://catalog-education.oracle.com/pls/certview/sharebadge?id=340F84A488CC6916FE344D08A32AC6881713E991203F2306D0176A1D24446003)
 
+### [🏅 Stanford University's Code in Place Section Leader](https://digitalcredential.stanford.edu/check/EF8F4D6ABBC73351BA365D7D2B4C2D698BB8D0DF317F1C25D00FC322A9838116VjJzcEhpZEg2NFlXWlFKOXJBS3V0MGovTytsaCt1ZytiQkVHQVNzbFlROHlrbFgr)
+
 ### 🧠 **Hackathon Participation:**  
   *Participated in the LabLab.AI Hackathon — showcasing innovative AI solutions and teamwork.*  
   
