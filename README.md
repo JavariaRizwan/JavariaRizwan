@@ -14,9 +14,9 @@ for freelance work? do reach, [📧 Email Me](mailto:javariarizwan332@gmail.com)
 
 ### [🏅 Stanford University's Code in Place Section Leader](https://digitalcredential.stanford.edu/check/EF8F4D6ABBC73351BA365D7D2B4C2D698BB8D0DF317F1C25D00FC322A9838116VjJzcEhpZEg2NFlXWlFKOXJBS3V0MGovTytsaCt1ZytiQkVHQVNzbFlROHlrbFgr)
 
-### [🏅 Stanford University's Code in Place X Section Leader](codeinplace.stanford.edu/cipx/certificate/gpyds3)
+### [🏅 Stanford University's Code in Place X Section Leader](https://codeinplace.stanford.edu/cipx/certificate/gpyds3)
 
-### [🏅 Stanford University's Probability for AI Section Leader](pai.stanford.edu/pai1/certificate/5wv5w6)
+### [🏅 Stanford University's Probability for AI Section Leader](https://pai.stanford.edu/pai1/certificate/5wv5w6)
 
 ### 🧠 **Hackathon Participation:**  
   *Participated in the LabLab.AI Hackathon — showcasing innovative AI solutions and teamwork.*  
